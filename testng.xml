@@ -9,5 +9,4 @@
       <class name="Testcases.AmazonReturns_Orders"/>
     </classes>
   </test> <!-- Test -->
-  
 </suite> <!-- Suite -->
